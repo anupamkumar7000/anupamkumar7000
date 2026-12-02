@@ -1,4 +1,8 @@
-## Hi there 👋
+My GitHub Profile README
+
+
+
+Visibility: Public
 
 <!--
 **anupamkumar7000/anupamkumar7000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
