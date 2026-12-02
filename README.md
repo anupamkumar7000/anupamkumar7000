@@ -1,20 +1,19 @@
-My GitHub Profile README
 
+# Hi, I'm Anupam Kumar 👋
 
+### B.Tech Computer Science Engineering Student
 
-Visibility: Public
+- 🌱 Currently learning Python and Programming
+- 💻 Interested in Software Development
+- 🐧 Exploring Linux and Open Source
+- 🎯 Working on improving my coding skills
 
-<!--
-**anupamkumar7000/anupamkumar7000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect with me
+- GitHub: https://github.com/anupamkumar7000
